@@ -11,3 +11,9 @@ int array_sum(const int *arr, int n) {
     for (int i = 0; i < n; i++) s += arr[i];
     return s;
 }
+
+void reverse_arr(int *arr, int n) {
+    for (int i = 0; i < n / 2; i++) {
+        int t = arr[i]; arr[i] = arr[n - 1 - i]; arr[n - 1 - i] = t;
+    }
+}
